@@ -11,7 +11,7 @@ export const PROFILE = {
   email: 'kidisttilahun84@gmail.com',
   githubUrl: 'https://github.com/kidist29',
   githubHandle: 'kidist29',
-  linkedinUrl: null,
+  linkedinUrl: 'https://www.linkedin.com/in/kidist-tilahun-2392a4457/',
   careerGoal: 'Software Development Internship',
   cvUrl: '/documents/Kidist_Tilahun_CV.pdf',
   cvFileName: 'Kidist_Tilahun_CV.pdf',
