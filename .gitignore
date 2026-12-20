@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+.tmp-npm-cache/
+
+# Environment & local form submissions
+.env
+.env.local
+server/submissions.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
