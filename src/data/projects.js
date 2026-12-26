@@ -1,5 +1,5 @@
-import ucsirsPreview from '../assets/projects/ucsirs-preview.jpg';
-import smsPreview from '../assets/projects/sms-preview.jpg';
+﻿import ucsirsPreview from '../assets/projects/ucsirs-preview.jpg';
+import smsPreview from '../assets/projects/sms-preview.png';
 import restaurantPreview from '../assets/projects/restaurant-preview.jpg';
 
 
@@ -48,3 +48,4 @@ export const PROJECTS = [
   },
  
 ];
+
