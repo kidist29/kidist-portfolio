@@ -1,8 +1,23 @@
+import ucsirsPreview from '../assets/projects/ucsirs-preview.jpg';
 import smsPreview from '../assets/projects/sms-preview.jpg';
 import restaurantPreview from '../assets/projects/restaurant-preview.jpg';
-import ucsirsPreview from '../assets/projects/ucsirs-preview.jpg';
+
 
 export const PROJECTS = [
+  {
+    id: 'ucsirs',
+    name: 'University Campus Safety and Incident Reporting System',
+    shortName: 'UCSIRS',
+    type: 'Academic Software Project',
+    status: 'LIVE PROJECT',
+    isLive: true,
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript'],
+    description:
+      'A completed university campus safety and incident reporting system built with Java, Spring Boot, PostgreSQL, HTML, CSS, and JavaScript to support structured campus incident reporting and live progress tracking.',
+    liveUrl: 'https://reporting-bk61.onrender.com/',
+    githubUrl: 'https://github.com/kass21tes162-glitch/reporting.git',
+    previewImage: ucsirsPreview,
+  },
   {
     id: 'student-management-system',
     name: 'Student Management System',
@@ -13,8 +28,8 @@ export const PROJECTS = [
     description:
       'A full-stack web-based Student Management System designed to organize and manage student information, enrollment details, teaching staff, departments, courses, and academic records through a structured PHP and MySQL backend.',
     liveUrl: 'https://kidistsms.ifree.page/student-management-system',
-    githubUrl: 'https://github.com/kidist29/student-management-system',
-    githubLabel: 'GitHub Repository',
+    githubUrl: 'https://github.com/kidist29',
+    githubLabel: 'GitHub Profile',
     previewImage: smsPreview,
   },
   {
@@ -31,18 +46,5 @@ export const PROJECTS = [
     githubLabel: 'GitHub Repository',
     previewImage: restaurantPreview,
   },
-  {
-    id: 'ucsirs',
-    name: 'University Campus Safety and Incident Reporting System',
-    shortName: 'UCSIRS',
-    type: 'Academic Software Project',
-    status: 'Academic Project',
-    isLive: false,
-    technologies: ['Java', 'Spring Boot', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
-    description:
-      'An academic campus safety and incident reporting system developed with Java and Spring Boot. The system is designed to support incident submission, role-based access, assignment, and status tracking for campus reports.',
-    liveUrl: null,
-    githubUrl: null,
-    previewImage: ucsirsPreview,
-  },
+ 
 ];
